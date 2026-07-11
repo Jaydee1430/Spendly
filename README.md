@@ -48,8 +48,3 @@ Environment notes
 - UserPrefs.kt centralizes local preferences; adjust it if you want to switch to Jetpack DataStore or add more settings.
 - UI screens are under the ui package—use them as starting points for changes.
 
-
-## Questions you might ask next
-- Where in the `ui/` package are the primary screens (list, detail, add expense) implemented?
-- Does `UserPrefs.kt` use Jetpack DataStore or SharedPreferences, and should it be migrated to DataStore?
-- Should `SeedData.kt` be extended to include additional currencies or categories for localization?
